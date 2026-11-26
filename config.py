@@ -30,7 +30,7 @@ OWNER_ID = int(os.environ.get("OWNER_ID", "8498350685")) # Owner id
 PORT = os.environ.get("PORT", "8001")
 #--------------------------------------------
 DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://filestorebot23_db_user:j1Bji6a8DBz6V3wa@cluster0.ekxxj75.mongodb.net/")
-DB_NAME = os.environ.get("DATABASE_NAME", "Clusterdb")
+DB_NAME = os.environ.get("DATABASE_NAME", "Cluster0")
 #--------------------------------------------
 FSUB_LINK_EXPIRY = int(os.getenv("FSUB_LINK_EXPIRY", "0"))  # 0 means no expiry
 BAN_SUPPORT = os.environ.get("BAN_SUPPORT", "https://t.me/CodeflixSupport")
@@ -40,17 +40,17 @@ START_PIC = os.environ.get("START_PIC", "https://ibb.co/PZ0xxDNV")
 FORCE_PIC = os.environ.get("FORCE_PIC", "https://ibb.co/6007Sh86")
 
 #--------------------------------------------
-SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "gplinks.com")
-SHORTLINK_API = os.environ.get("SHORTLINK_API", "0608067dd9c0338bde749ced9a120076f4e48dd8")
+SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "")
+SHORTLINK_API = os.environ.get("SHORTLINK_API", "")
 TUT_VID = os.environ.get("TUT_VID","https://t.me/howto0penlinkss/35")
 SHORT_MSG = "<b>👇𝗖𝗹𝗶𝗰𝗸 𝗼𝗻 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝗕𝘂𝘁𝘁𝗼𝗻</b>"
 
 SHORTENER_PIC = os.environ.get("SHORTENER_PIC", "https://ibb.co/PZ0xxDNV")
-INSHORT_URL = os.environ.get("INSHORT_URL", "arolinks.com")
-INSHORT_API = os.environ.get("INSHORT_API", "110ceac80415c142239e129e1f7fba982c7c363e")
+INSHORT_URL = os.environ.get("INSHORT_URL", "")
+INSHORT_API = os.environ.get("INSHORT_API", "")
 
-GPLINKS_URL = os.environ.get("GPLINKS_URL", "gplinks.com")
-GPLINKS_API = os.environ.get("GPLINKS_API", "0608067dd9c0338bde749ced9a120076f4e48dd8")
+GPLINKS_URL = os.environ.get("GPLINKS_URL", "")
+GPLINKS_API = os.environ.get("GPLINKS_API", "")
 
 TUTORIAL_URL = os.environ.get("TUTORIAL_URL", "https://t.me/howto0penlinkss/35")
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "https://t.me/howto0penlinkss/35")
