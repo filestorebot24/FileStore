@@ -23,7 +23,7 @@ APP_ID = int(os.environ.get("APP_ID", "22713367")) #Your API ID from my.telegram
 API_HASH = os.environ.get("API_HASH", "dc3d2cc32f9d4cf949ca6509e790fbc6") #Your API Hash from my.telegram.org
 #--------------------------------------------
 
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002909173240")) #Your db channel Id
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1006021568497")) #Your db channel Id
 OWNER = os.environ.get("OWNER", "Levi_a23") # Owner username without @
 OWNER_ID = int(os.environ.get("OWNER_ID", "8498350685")) # Owner id
 #--------------------------------------------
